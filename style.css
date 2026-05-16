@@ -1,0 +1,31 @@
+.product-card{
+    background-color: lightgray;
+    box-shadow:
+         0 4px 6px -1px rgba(0, 0, 0, 0.1),
+        0 2px 4px -1px rgba(0, 0, 0, 0.06);
+
+         border-radius: 5px;
+
+    width: 300px;
+    margin: auto; 
+    border: 8px dotted orange;
+  
+}
+img{
+    width: 300px;
+    height: auto;
+}
+.product-title{
+    text-align: center;
+}
+.product-description{
+   width: 300px;
+   height: 200px;
+    overflow: scroll;
+}
+.product-card:hover .product-price{
+    visibility: visible;
+}
+.product-card .product-price{
+    visibility: hidden;
+}
